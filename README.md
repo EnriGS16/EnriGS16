@@ -37,7 +37,7 @@ Estudiante de **Ingeniería en Computación** en la **ESPOL** (Guayaquil, Ecuado
   <a href="mailto:garcia.cgs2006@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-<a href="(https://drive.google.com/file/d/1yWVG-NYlRHoyU4M3pg51OkuywBbtVy5d/view?usp=drive_link)">
+<a href="https://drive.google.com/file/d/1yWVG-NYlRHoyU4M3pg51OkuywBbtVy5d/view?usp=drive_link">
     <img src="https://img.shields.io/badge/Ver_CV-PDF-1E2E4A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Ver CV" />
   </a>
 </p>
